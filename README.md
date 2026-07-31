@@ -1,4 +1,4 @@
-# Nom du projet
+# Projet en JAVA
 
 Simulation des Pirates et des Marines sur un terrain (en JAVA).
 
