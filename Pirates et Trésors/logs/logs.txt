@@ -1,0 +1,1748 @@
+
+===== TEST 1: PETITE SIMULATION =====
+:--:--:--:--:--:
+|  |  |  |  |  |
+:--:--:--:--:--:
+|  |  |  |  |  |
+:--:--:--:--:--:
+|  |  |  |  |  |
+:--:--:--:--:--:
+|  |  |  |  |  |
+:--:--:--:--:--:
+|  |  |  |  |  |
+:--:--:--:--:--:
+Terrain de 5x5 cases : toutes les cases sont libres.
+
+Création d'une ressource=Bombe[id:1 quantite:11 position:(-1,-1)]
+Ajout de Bombe[id:1 quantite:11 position:(5,5)] effectuée !
+
+Création d'une ressource=Tresor[id:2 quantite:9 position:(-1,-1)]
+Ajout de Tresor[id:2 quantite:9 position:(3,2)] effectuée !
+
+Création d'une ressource=Bombe[id:3 quantite:13 position:(-1,-1)]
+Ajout de Bombe[id:3 quantite:13 position:(4,2)] effectuée !
+
+Création d'une ressource=Tresor[id:4 quantite:11 position:(-1,-1)]
+Ajout de Tresor[id:4 quantite:11 position:(4,4)] effectuée !
+
+Création d'une ressource=Tresor[id:5 quantite:11 position:(-1,-1)]
+Ajout de Tresor[id:5 quantite:11 position:(5,1)] effectuée !
+
+Création d'une ressource=Tresor[id:6 quantite:15 position:(-1,-1)]
+Ajout de Tresor[id:6 quantite:15 position:(-1,-1)] impossible, la case est occupée !
+
+Création d'une ressource=Tresor[id:7 quantite:8 position:(-1,-1)]
+Ajout de Tresor[id:7 quantite:8 position:(5,3)] effectuée !
+
+Création d'une ressource=Tresor[id:8 quantite:7 position:(-1,-1)]
+Ajout de Tresor[id:8 quantite:7 position:(2,4)] effectuée !
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|      |Tresor|      |      |      |
+:------:------:------:------:------:
+|      |Bombe |      |Tresor|      |
+:------:------:------:------:------:
+|Tresor|      |Tresor|      |Bombe |
+:------:------:------:------:------:
+Terrain de 5x5 cases : il y a 7 cases occupées.
+Ajout de Pirate 1 (4,2) - HP: 50 - Or: 0 effectuée !
+Ajout de Pirate 2 (5,5) - HP: 50 - Or: 0 effectuée !
+Ajout de Pirate 3 (2,1) - HP: 50 - Or: 0 effectuée !
+Ajout de Pirate 4 (5,2) - HP: 50 - Or: 0 effectuée !
+===== NOUVELLE SIMULATION =====
+Pirate 1 se déplace!
+Pirate 2 reste sur même place!
+Pirate 2 subit une bombe: -11 HP!
+Bombe explosée!
+Pirate 3 se déplace!
+Pirate 4 se déplace!
+Pirate 4 ramasse: 8 or!
+Trésor trouvé!
+---- AGENTS ----
+Pirate 1 (4,1) - HP: 50 - Or: 0
+Pirate 2 (5,5) - HP: 39 - Or: 0
+Pirate 3 (1,1) - HP: 50 - Or: 0
+Pirate 4 (5,3) - HP: 50 - Or: 8
+---- RESSOURCES ----
+Tresor[id:2 quantite:9 position:(3,2)]
+Bombe[id:3 quantite:12 position:(4,2)]
+Tresor[id:4 quantite:11 position:(4,4)]
+Tresor[id:5 quantite:11 position:(5,1)]
+Tresor[id:8 quantite:7 position:(2,4)]
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|      |Tresor|      |      |      |
+:------:------:------:------:------:
+|      |Bombe |      |Tresor|      |
+:------:------:------:------:------:
+|Tresor|      |      |      |      |
+:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Pirate 1 se déplace!
+Pirate 1 subit une bombe: -12 HP!
+Bombe explosée!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Pirate 4 se déplace!
+---- AGENTS ----
+Pirate 1 (4,2) - HP: 38 - Or: 0
+Pirate 2 (4,5) - HP: 39 - Or: 0
+Pirate 3 (2,1) - HP: 50 - Or: 0
+Pirate 4 (4,3) - HP: 50 - Or: 8
+---- RESSOURCES ----
+Tresor[id:2 quantite:9 position:(3,2)]
+Tresor[id:4 quantite:11 position:(4,4)]
+Tresor[id:5 quantite:11 position:(5,1)]
+Tresor[id:8 quantite:7 position:(2,4)]
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|      |Tresor|      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|Tresor|      |      |      |      |
+:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Pirate 1 se déplace!
+Pirate 1 ramasse: 9 or!
+Trésor trouvé!
+Pirate 2 reste sur même place!
+Pirate 3 se déplace!
+Pirate 4 se déplace!
+---- AGENTS ----
+Pirate 1 (3,2) - HP: 38 - Or: 9
+Pirate 2 (4,5) - HP: 39 - Or: 0
+Pirate 3 (3,1) - HP: 50 - Or: 0
+Pirate 4 (4,2) - HP: 50 - Or: 8
+---- RESSOURCES ----
+Tresor[id:4 quantite:11 position:(4,4)]
+Tresor[id:5 quantite:11 position:(5,1)]
+Tresor[id:8 quantite:7 position:(2,4)]
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|Tresor|      |      |      |      |
+:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Pirate 1 se déplace!
+Pirate 2 reste sur même place!
+Pirate 3 se déplace!
+Pirate 4 se déplace!
+---- AGENTS ----
+Pirate 1 (3,1) - HP: 38 - Or: 9
+Pirate 2 (4,5) - HP: 39 - Or: 0
+Pirate 3 (4,1) - HP: 50 - Or: 0
+Pirate 4 (5,2) - HP: 50 - Or: 8
+---- RESSOURCES ----
+Tresor[id:4 quantite:11 position:(4,4)]
+Tresor[id:5 quantite:11 position:(5,1)]
+Tresor[id:8 quantite:7 position:(2,4)]
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|Tresor|      |      |      |      |
+:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Pirate 1 se déplace!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Pirate 3 ramasse: 11 or!
+Trésor trouvé!
+Pirate 4 se déplace!
+---- AGENTS ----
+Pirate 1 (2,1) - HP: 38 - Or: 9
+Pirate 2 (5,5) - HP: 39 - Or: 0
+Pirate 3 (5,1) - HP: 50 - Or: 11
+Pirate 4 (4,2) - HP: 50 - Or: 8
+---- RESSOURCES ----
+Tresor[id:4 quantite:11 position:(4,4)]
+Tresor[id:8 quantite:7 position:(2,4)]
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+|      |      |      |Tresor|      |
+:------:------:------:------:------:
+|      |      |      |      |      |
+:------:------:------:------:------:
+===== FIN SIMULATION =====
+Liste des ressources présentes actuellement sur le terrain :
+- Tresor[id:8 quantite:7 position:(2,4)]
+- Tresor[id:4 quantite:11 position:(4,4)]
+Les infos à voir:
+- Nombre de marines: 0
+- Nombre de pirates: 4
+- Or: 28
+- Pirates arrêtées: 0
+- Bombes activées: 2
+- Nombre de fois (en panne): 0
+
+
+
+===== TEST 2: MOYENNE SIMULATION =====
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+Terrain de 10x10 cases : toutes les cases sont libres.
+
+Création d'une ressource=Bombe[id:1 quantite:10 position:(-1,-1)]
+Ajout de Bombe[id:1 quantite:10 position:(8,10)] effectuée !
+
+Création d'une ressource=Bombe[id:2 quantite:17 position:(-1,-1)]
+Ajout de Bombe[id:2 quantite:17 position:(5,6)] effectuée !
+
+Création d'une ressource=Tresor[id:3 quantite:8 position:(-1,-1)]
+Ajout de Tresor[id:3 quantite:8 position:(4,4)] effectuée !
+
+Création d'une ressource=Bombe[id:4 quantite:21 position:(-1,-1)]
+Ajout de Bombe[id:4 quantite:21 position:(4,2)] effectuée !
+
+Création d'une ressource=Tresor[id:5 quantite:12 position:(-1,-1)]
+Ajout de Tresor[id:5 quantite:12 position:(6,5)] effectuée !
+
+Création d'une ressource=Bombe[id:6 quantite:26 position:(-1,-1)]
+Ajout de Bombe[id:6 quantite:26 position:(7,4)] effectuée !
+
+Création d'une ressource=Bombe[id:7 quantite:28 position:(-1,-1)]
+Ajout de Bombe[id:7 quantite:28 position:(10,8)] effectuée !
+
+Création d'une ressource=Tresor[id:8 quantite:5 position:(-1,-1)]
+Ajout de Tresor[id:8 quantite:5 position:(5,1)] effectuée !
+
+Création d'une ressource=Tresor[id:9 quantite:7 position:(-1,-1)]
+Ajout de Tresor[id:9 quantite:7 position:(7,7)] effectuée !
+
+Création d'une ressource=Bombe[id:10 quantite:29 position:(-1,-1)]
+Ajout de Bombe[id:10 quantite:29 position:(9,3)] effectuée !
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Bombe |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |Tresor|      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+Terrain de 10x10 cases : il y a 10 cases occupées.
+Ajout de Marine 1 (4,5) - HP: 25:
+ effectuée !
+Ajout de Pirate 1 (7,8) - HP: 50 - Or: 0 effectuée !
+Ajout de Marine 2 (7,2) - HP: 25:
+ effectuée !
+Ajout de Pirate 2 (10,7) - HP: 50 - Or: 0 effectuée !
+Ajout de Pirate 3 (4,9) - HP: 50 - Or: 0 effectuée !
+Ajout de Marine 3 (5,3) - HP: 25:
+ effectuée !
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Marine 2 se déplace!
+Pirate 2 se déplace!
+Pirate 2 subit une bombe: -28 HP!
+Bombe explosée!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (4,4) - HP: 25:
+
+Pirate 1 (8,8) - HP: 50 - Or: 0
+Marine 2 (6,2) - HP: 25:
+
+Pirate 2 (10,8) - HP: 22 - Or: 0
+Pirate 3 (5,9) - HP: 50 - Or: 0
+Marine 3 (4,3) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:9 position:(8,10)]
+Bombe[id:2 quantite:16 position:(5,6)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Bombe[id:4 quantite:20 position:(4,2)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:25 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Tresor[id:9 quantite:7 position:(7,7)]
+Bombe[id:10 quantite:28 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Bombe |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |Tresor|      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Marine 2 se déplace!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (5,4) - HP: 25:
+
+Pirate 1 (7,8) - HP: 50 - Or: 0
+Marine 2 (5,2) - HP: 25:
+
+Pirate 2 (10,9) - HP: 22 - Or: 0
+Pirate 3 (5,10) - HP: 50 - Or: 0
+Marine 3 (4,4) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:8 position:(8,10)]
+Bombe[id:2 quantite:15 position:(5,6)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Bombe[id:4 quantite:19 position:(4,2)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:24 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Tresor[id:9 quantite:7 position:(7,7)]
+Bombe[id:10 quantite:27 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Bombe |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |Tresor|      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Pirate 1 ramasse: 7 or!
+Trésor trouvé!
+Marine 2 se déplace!
+Bombe explosée!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (6,4) - HP: 25:
+
+Pirate 1 (7,7) - HP: 50 - Or: 7
+Marine 2 (4,2) - HP: 6:
+
+Pirate 2 (10,8) - HP: 22 - Or: 0
+Pirate 3 (6,10) - HP: 50 - Or: 0
+Marine 3 (3,4) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:7 position:(8,10)]
+Bombe[id:2 quantite:14 position:(5,6)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:23 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Bombe[id:10 quantite:26 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Marine 2 se déplace!
+Pirate 2 reste sur même place!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (5,4) - HP: 25:
+
+Pirate 1 (7,8) - HP: 50 - Or: 7
+Marine 2 (5,2) - HP: 6:
+
+Pirate 2 (10,8) - HP: 22 - Or: 0
+Pirate 3 (7,10) - HP: 50 - Or: 0
+Marine 3 (4,4) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:6 position:(8,10)]
+Bombe[id:2 quantite:13 position:(5,6)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:22 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Bombe[id:10 quantite:25 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Marine 2 se déplace!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (4,4) - HP: 25:
+
+Pirate 1 (7,7) - HP: 50 - Or: 7
+Marine 2 (5,1) - HP: 6:
+
+Pirate 2 (10,9) - HP: 22 - Or: 0
+Pirate 3 (6,10) - HP: 50 - Or: 0
+Marine 3 (5,4) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:5 position:(8,10)]
+Bombe[id:2 quantite:12 position:(5,6)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:21 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Bombe[id:10 quantite:24 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Marine 2 reste sur même place!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (4,3) - HP: 25:
+
+Pirate 1 (6,7) - HP: 50 - Or: 7
+Marine 2 (5,1) - HP: 6:
+
+Pirate 2 (10,8) - HP: 22 - Or: 0
+Pirate 3 (6,9) - HP: 50 - Or: 0
+Marine 3 (4,4) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:4 position:(8,10)]
+Bombe[id:2 quantite:11 position:(5,6)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:20 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Bombe[id:10 quantite:23 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Marine 2 reste sur même place!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (3,3) - HP: 25:
+
+Pirate 1 (5,7) - HP: 50 - Or: 7
+Marine 2 (5,1) - HP: 6:
+
+Pirate 2 (10,9) - HP: 22 - Or: 0
+Pirate 3 (6,8) - HP: 50 - Or: 0
+Marine 3 (4,3) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:3 position:(8,10)]
+Bombe[id:2 quantite:10 position:(5,6)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:19 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Bombe[id:10 quantite:22 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Pirate 1 subit une bombe: -10 HP!
+Bombe explosée!
+Marine 2 se déplace!
+Pirate 2 reste sur même place!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (2,3) - HP: 25:
+
+Pirate 1 (5,6) - HP: 40 - Or: 7
+Marine 2 (4,1) - HP: 6:
+
+Pirate 2 (10,9) - HP: 22 - Or: 0
+Pirate 3 (6,7) - HP: 50 - Or: 0
+Marine 3 (4,2) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:2 position:(8,10)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:18 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Bombe[id:10 quantite:21 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Marine 2 se déplace!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (2,2) - HP: 25:
+
+Pirate 1 (4,6) - HP: 40 - Or: 7
+Marine 2 (4,2) - HP: 6:
+
+Pirate 2 (9,9) - HP: 22 - Or: 0
+Pirate 3 (5,7) - HP: 50 - Or: 0
+Marine 3 (4,3) - HP: 25:
+
+---- RESSOURCES ----
+Bombe[id:1 quantite:1 position:(8,10)]
+Tresor[id:3 quantite:8 position:(4,4)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:17 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Bombe[id:10 quantite:20 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 1 se déplace!
+Marine 2 se déplace!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Marine 3 se déplace!
+---- AGENTS ----
+Marine 1 (3,2) - HP: 25:
+
+Pirate 1 (5,6) - HP: 40 - Or: 7
+Marine 2 (4,1) - HP: 6:
+
+Pirate 2 (10,9) - HP: 22 - Or: 0
+Pirate 3 (4,7) - HP: 50 - Or: 0
+Marine 3 (5,3) - HP: 25:
+
+---- RESSOURCES ----
+Tresor[id:3 quantite:8 position:(4,4)]
+Tresor[id:5 quantite:12 position:(6,5)]
+Bombe[id:6 quantite:16 position:(7,4)]
+Tresor[id:8 quantite:5 position:(5,1)]
+Bombe[id:10 quantite:19 position:(9,3)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |Tresor|      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Bombe |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Bombe |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+===== FIN SIMULATION =====
+Liste des ressources présentes actuellement sur le terrain :
+- Tresor[id:3 quantite:8 position:(4,4)]
+- Tresor[id:8 quantite:5 position:(5,1)]
+- Tresor[id:5 quantite:12 position:(6,5)]
+- Bombe[id:6 quantite:16 position:(7,4)]
+- Bombe[id:10 quantite:19 position:(9,3)]
+Les infos à voir:
+- Nombre de marines: 3
+- Nombre de pirates: 3
+- Or: 7
+- Pirates arrêtées: 0
+- Bombes activées: 3
+- Nombre de fois (en panne): 0
+
+
+
+===== TEST 3: GRANDE SIMULATION =====
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+|  |  |  |  |  |  |  |  |  |  |
+:--:--:--:--:--:--:--:--:--:--:
+Terrain de 10x10 cases : toutes les cases sont libres.
+
+Création d'une ressource=Tresor[id:1 quantite:14 position:(-1,-1)]
+Ajout de Tresor[id:1 quantite:14 position:(7,2)] effectuée !
+
+Création d'une ressource=Bombe[id:2 quantite:24 position:(-1,-1)]
+Ajout de Bombe[id:2 quantite:24 position:(5,9)] effectuée !
+
+Création d'une ressource=Tresor[id:3 quantite:7 position:(-1,-1)]
+Ajout de Tresor[id:3 quantite:7 position:(9,6)] effectuée !
+
+Création d'une ressource=Tresor[id:4 quantite:7 position:(-1,-1)]
+Ajout de Tresor[id:4 quantite:7 position:(9,10)] effectuée !
+
+Création d'une ressource=Bombe[id:5 quantite:29 position:(-1,-1)]
+Ajout de Bombe[id:5 quantite:29 position:(3,9)] effectuée !
+
+Création d'une ressource=Tresor[id:6 quantite:11 position:(-1,-1)]
+Ajout de Tresor[id:6 quantite:11 position:(9,7)] effectuée !
+
+Création d'une ressource=Bombe[id:7 quantite:16 position:(-1,-1)]
+Ajout de Bombe[id:7 quantite:16 position:(7,5)] effectuée !
+
+Création d'une ressource=Bombe[id:8 quantite:19 position:(-1,-1)]
+Ajout de Bombe[id:8 quantite:19 position:(6,8)] effectuée !
+
+Création d'une ressource=Tresor[id:9 quantite:11 position:(-1,-1)]
+Ajout de Tresor[id:9 quantite:11 position:(3,3)] effectuée !
+
+Création d'une ressource=Bombe[id:10 quantite:11 position:(-1,-1)]
+Ajout de Bombe[id:10 quantite:11 position:(-1,-1)] impossible, la case est occupée !
+
+Création d'une ressource=Bombe[id:11 quantite:26 position:(-1,-1)]
+Ajout de Bombe[id:11 quantite:26 position:(1,6)] effectuée !
+
+Création d'une ressource=Tresor[id:12 quantite:13 position:(-1,-1)]
+Ajout de Tresor[id:12 quantite:13 position:(8,4)] effectuée !
+
+Création d'une ressource=Tresor[id:13 quantite:9 position:(-1,-1)]
+Ajout de Tresor[id:13 quantite:9 position:(6,2)] effectuée !
+
+Création d'une ressource=Bombe[id:14 quantite:19 position:(-1,-1)]
+Ajout de Bombe[id:14 quantite:19 position:(3,4)] effectuée !
+
+Création d'une ressource=Bombe[id:15 quantite:23 position:(-1,-1)]
+Ajout de Bombe[id:15 quantite:23 position:(3,1)] effectuée !
+
+Création d'une ressource=Bombe[id:16 quantite:19 position:(-1,-1)]
+Ajout de Bombe[id:16 quantite:19 position:(2,2)] effectuée !
+
+Création d'une ressource=Bombe[id:17 quantite:28 position:(-1,-1)]
+Ajout de Bombe[id:17 quantite:28 position:(10,9)] effectuée !
+
+Création d'une ressource=Tresor[id:18 quantite:9 position:(-1,-1)]
+Ajout de Tresor[id:18 quantite:9 position:(6,4)] effectuée !
+
+Création d'une ressource=Bombe[id:19 quantite:27 position:(-1,-1)]
+Ajout de Bombe[id:19 quantite:27 position:(4,7)] effectuée !
+
+Création d'une ressource=Tresor[id:20 quantite:13 position:(-1,-1)]
+Ajout de Tresor[id:20 quantite:13 position:(5,1)] effectuée !
+
+Création d'une ressource=Tresor[id:21 quantite:8 position:(-1,-1)]
+Ajout de Tresor[id:21 quantite:8 position:(1,2)] effectuée !
+
+Création d'une ressource=Bombe[id:22 quantite:18 position:(-1,-1)]
+Ajout de Bombe[id:22 quantite:18 position:(2,4)] effectuée !
+
+Création d'une ressource=Tresor[id:23 quantite:14 position:(-1,-1)]
+Ajout de Tresor[id:23 quantite:14 position:(1,3)] effectuée !
+
+Création d'une ressource=Tresor[id:24 quantite:9 position:(-1,-1)]
+Ajout de Tresor[id:24 quantite:9 position:(10,1)] effectuée !
+
+Création d'une ressource=Tresor[id:25 quantite:14 position:(-1,-1)]
+Ajout de Tresor[id:25 quantite:14 position:(2,10)] effectuée !
+
+Création d'une ressource=Bombe[id:26 quantite:28 position:(-1,-1)]
+Ajout de Bombe[id:26 quantite:28 position:(10,10)] effectuée !
+
+Création d'une ressource=Bombe[id:27 quantite:16 position:(-1,-1)]
+Ajout de Bombe[id:27 quantite:16 position:(-1,-1)] impossible, la case est occupée !
+
+Création d'une ressource=Bombe[id:28 quantite:30 position:(-1,-1)]
+Ajout de Bombe[id:28 quantite:30 position:(-1,-1)] impossible, la case est occupée !
+
+Création d'une ressource=Tresor[id:29 quantite:10 position:(-1,-1)]
+Ajout de Tresor[id:29 quantite:10 position:(3,8)] effectuée !
+
+Création d'une ressource=Tresor[id:30 quantite:14 position:(-1,-1)]
+Ajout de Tresor[id:30 quantite:14 position:(-1,-1)] impossible, la case est occupée !
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|Tresor|      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Bombe |      |Bombe |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|Bombe |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |Bombe |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |Tresor|Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+Terrain de 10x10 cases : il y a 26 cases occupées.
+Ajout de Pirate 1 (4,2) - HP: 50 - Or: 0 effectuée !
+Ajout de Marine 1 (5,3) - HP: 25:
+ effectuée !
+Ajout de Pirate 2 (8,1) - HP: 50 - Or: 0 effectuée !
+Ajout de Pirate 3 (10,3) - HP: 50 - Or: 0 effectuée !
+Ajout de Marine 2 (4,7) - HP: 25:
+ effectuée !
+Ajout de Marine 3 (5,2) - HP: 25:
+ effectuée !
+Ajout de Marine 4 (6,2) - HP: 25:
+ effectuée !
+Ajout de Marine 5 (3,4) - HP: 25:
+ effectuée !
+Ajout de Marine 6 (4,1) - HP: 25:
+ effectuée !
+Ajout de Pirate 4 (1,2) - HP: 50 - Or: 0 effectuée !
+===== NOUVELLE SIMULATION =====
+Pirate 1 se déplace!
+Marine 1 se déplace!
+Pirate 1 arrêté!
+Pirate 2 se déplace!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Marine 6 se déplace!
+Pirate 4 se déplace!
+---- AGENTS ----
+Pirate 1 (4,3) - HP: 0 - Or: 0
+Marine 1 (4,3) - HP: 25:
+        Pirate 1 (4,3) - HP: 0 - Or: 0
+
+Pirate 2 (7,1) - HP: 50 - Or: 0
+Pirate 3 (10,4) - HP: 50 - Or: 0
+Marine 2 (4,8) - HP: 25:
+
+Marine 3 (5,3) - HP: 25:
+
+Marine 4 (5,2) - HP: 25:
+
+Marine 5 (3,3) - HP: 25:
+
+Marine 6 (4,2) - HP: 25:
+
+Pirate 4 (1,1) - HP: 50 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:23 position:(5,9)]
+Tresor[id:3 quantite:7 position:(9,6)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:28 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:15 position:(7,5)]
+Bombe[id:8 quantite:18 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Bombe[id:11 quantite:25 position:(1,6)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:14 quantite:18 position:(3,4)]
+Bombe[id:15 quantite:22 position:(3,1)]
+Bombe[id:16 quantite:18 position:(2,2)]
+Bombe[id:17 quantite:27 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Bombe[id:19 quantite:26 position:(4,7)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:21 quantite:8 position:(1,2)]
+Bombe[id:22 quantite:17 position:(2,4)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:27 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|Tresor|      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Bombe |      |Bombe |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|Bombe |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |Bombe |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |Tresor|Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 2 reste sur même place!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Bombe explosée!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Marine 6 se déplace!
+Pirate 4 se déplace!
+Pirate 4 ramasse: 8 or!
+Trésor trouvé!
+---- AGENTS ----
+Pirate 1 (4,4) - HP: 0 - Or: 0
+Marine 1 (4,4) - HP: 25:
+        Pirate 1 (4,4) - HP: 0 - Or: 0
+
+Pirate 2 (7,1) - HP: 50 - Or: 0
+Pirate 3 (10,3) - HP: 50 - Or: 0
+Marine 2 (4,7) - HP: -1:
+
+Marine 3 (5,4) - HP: 25:
+
+Marine 4 (4,2) - HP: 25:
+
+Marine 5 (2,3) - HP: 25:
+
+Marine 6 (5,2) - HP: 25:
+
+Pirate 4 (1,2) - HP: 50 - Or: 8
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:22 position:(5,9)]
+Tresor[id:3 quantite:7 position:(9,6)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:27 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:14 position:(7,5)]
+Bombe[id:8 quantite:17 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Bombe[id:11 quantite:24 position:(1,6)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:14 quantite:17 position:(3,4)]
+Bombe[id:15 quantite:21 position:(3,1)]
+Bombe[id:16 quantite:17 position:(2,2)]
+Bombe[id:17 quantite:26 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Bombe[id:22 quantite:16 position:(2,4)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:26 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Bombe |      |Bombe |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|Bombe |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |Tresor|Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Bombe explosée!
+Pirate 2 reste sur même place!
+Pirate 3 se déplace!
+Marine 2 est en panne!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Bombe explosée!
+Marine 6 se déplace!
+Pirate 2 arrêté!
+Pirate 4 se déplace!
+Pirate 4 subit une bombe: -17 HP!
+Bombe explosée!
+---- AGENTS ----
+Pirate 1 (3,4) - HP: 0 - Or: 0
+Marine 1 (3,4) - HP: 8:
+        Pirate 1 (3,4) - HP: 0 - Or: 0
+
+Pirate 2 (6,2) - HP: 0 - Or: 0
+Pirate 3 (10,4) - HP: 50 - Or: 0
+Marine 2 (4,7) - HP: 25:
+
+Marine 3 (5,5) - HP: 25:
+
+Marine 4 (4,3) - HP: 25:
+
+Marine 5 (2,4) - HP: 9:
+
+Marine 6 (6,2) - HP: 25:
+        Pirate 2 (6,2) - HP: 0 - Or: 0
+
+Pirate 4 (2,2) - HP: 33 - Or: 8
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:21 position:(5,9)]
+Tresor[id:3 quantite:7 position:(9,6)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:26 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:13 position:(7,5)]
+Bombe[id:8 quantite:16 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Bombe[id:11 quantite:23 position:(1,6)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:20 position:(3,1)]
+Bombe[id:17 quantite:25 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:25 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |Tresor|Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Pirate 4 arrêté!
+Marine 6 se déplace!
+---- AGENTS ----
+Pirate 1 (3,5) - HP: 0 - Or: 0
+Marine 1 (3,5) - HP: 8:
+        Pirate 1 (3,5) - HP: 0 - Or: 0
+
+Pirate 2 (6,3) - HP: 0 - Or: 0
+Pirate 3 (10,3) - HP: 50 - Or: 0
+Marine 2 (4,6) - HP: 25:
+
+Marine 3 (5,6) - HP: 25:
+
+Marine 4 (5,3) - HP: 25:
+
+Marine 5 (2,3) - HP: 9:
+        Pirate 4 (2,3) - HP: 0 - Or: 0
+
+Marine 6 (6,3) - HP: 25:
+        Pirate 2 (6,3) - HP: 0 - Or: 0
+
+Pirate 4 (2,3) - HP: 0 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:20 position:(5,9)]
+Tresor[id:3 quantite:7 position:(9,6)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:25 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:12 position:(7,5)]
+Bombe[id:8 quantite:15 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Bombe[id:11 quantite:22 position:(1,6)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:19 position:(3,1)]
+Bombe[id:17 quantite:24 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:24 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |Tresor|Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Marine 6 se déplace!
+---- AGENTS ----
+Pirate 1 (4,5) - HP: 0 - Or: 0
+Marine 1 (4,5) - HP: 8:
+        Pirate 1 (4,5) - HP: 0 - Or: 0
+
+Pirate 2 (5,3) - HP: 0 - Or: 0
+Pirate 3 (10,4) - HP: 50 - Or: 0
+Marine 2 (3,6) - HP: 25:
+
+Marine 3 (5,7) - HP: 25:
+
+Marine 4 (5,4) - HP: 25:
+
+Marine 5 (2,4) - HP: 9:
+        Pirate 4 (2,4) - HP: 0 - Or: 0
+
+Marine 6 (5,3) - HP: 25:
+        Pirate 2 (5,3) - HP: 0 - Or: 0
+
+Pirate 4 (2,4) - HP: 0 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:19 position:(5,9)]
+Tresor[id:3 quantite:7 position:(9,6)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:24 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:11 position:(7,5)]
+Bombe[id:8 quantite:14 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Bombe[id:11 quantite:21 position:(1,6)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:18 position:(3,1)]
+Bombe[id:17 quantite:23 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:23 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |Tresor|Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Marine 6 se déplace!
+---- AGENTS ----
+Pirate 1 (5,5) - HP: 0 - Or: 0
+Marine 1 (5,5) - HP: 8:
+        Pirate 1 (5,5) - HP: 0 - Or: 0
+
+Pirate 2 (4,3) - HP: 0 - Or: 0
+Pirate 3 (9,4) - HP: 50 - Or: 0
+Marine 2 (4,6) - HP: 25:
+
+Marine 3 (4,7) - HP: 25:
+
+Marine 4 (5,5) - HP: 25:
+
+Marine 5 (1,4) - HP: 9:
+        Pirate 4 (1,4) - HP: 0 - Or: 0
+
+Marine 6 (4,3) - HP: 25:
+        Pirate 2 (4,3) - HP: 0 - Or: 0
+
+Pirate 4 (1,4) - HP: 0 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:18 position:(5,9)]
+Tresor[id:3 quantite:7 position:(9,6)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:23 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:10 position:(7,5)]
+Bombe[id:8 quantite:13 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Bombe[id:11 quantite:20 position:(1,6)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:17 position:(3,1)]
+Bombe[id:17 quantite:22 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:22 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |Tresor|Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Marine 6 se déplace!
+---- AGENTS ----
+Pirate 1 (4,5) - HP: 0 - Or: 0
+Marine 1 (4,5) - HP: 8:
+        Pirate 1 (4,5) - HP: 0 - Or: 0
+
+Pirate 2 (4,4) - HP: 0 - Or: 0
+Pirate 3 (9,5) - HP: 50 - Or: 0
+Marine 2 (4,5) - HP: 25:
+
+Marine 3 (4,8) - HP: 25:
+
+Marine 4 (6,5) - HP: 25:
+
+Marine 5 (1,5) - HP: 9:
+        Pirate 4 (1,5) - HP: 0 - Or: 0
+
+Marine 6 (4,4) - HP: 25:
+        Pirate 2 (4,4) - HP: 0 - Or: 0
+
+Pirate 4 (1,5) - HP: 0 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:17 position:(5,9)]
+Tresor[id:3 quantite:7 position:(9,6)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:22 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:9 position:(7,5)]
+Bombe[id:8 quantite:12 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Bombe[id:11 quantite:19 position:(1,6)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:16 position:(3,1)]
+Bombe[id:17 quantite:21 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:21 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |Bombe |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |Tresor|Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 3 se déplace!
+Pirate 3 ramasse: 7 or!
+Trésor trouvé!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Bombe explosée!
+Marine 6 se déplace!
+---- AGENTS ----
+Pirate 1 (4,4) - HP: 0 - Or: 0
+Marine 1 (4,4) - HP: 8:
+        Pirate 1 (4,4) - HP: 0 - Or: 0
+
+Pirate 2 (4,3) - HP: 0 - Or: 0
+Pirate 3 (9,6) - HP: 50 - Or: 7
+Marine 2 (5,5) - HP: 25:
+
+Marine 3 (4,7) - HP: 25:
+
+Marine 4 (6,6) - HP: 25:
+
+Marine 5 (1,6) - HP: -10:
+        Pirate 4 (1,6) - HP: 0 - Or: 0
+
+Marine 6 (4,3) - HP: 25:
+        Pirate 2 (4,3) - HP: 0 - Or: 0
+
+Pirate 4 (1,6) - HP: 0 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:16 position:(5,9)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:21 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:8 position:(7,5)]
+Bombe[id:8 quantite:11 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:15 position:(3,1)]
+Bombe[id:17 quantite:20 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:20 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 est en panne!
+Marine 6 se déplace!
+---- AGENTS ----
+Pirate 1 (4,3) - HP: 0 - Or: 0
+Marine 1 (4,3) - HP: 8:
+        Pirate 1 (4,3) - HP: 0 - Or: 0
+
+Pirate 2 (4,2) - HP: 0 - Or: 0
+Pirate 3 (8,6) - HP: 50 - Or: 7
+Marine 2 (6,5) - HP: 25:
+
+Marine 3 (4,8) - HP: 25:
+
+Marine 4 (6,5) - HP: 25:
+
+Marine 5 (1,6) - HP: 25:
+        Pirate 4 (1,6) - HP: 0 - Or: 0
+
+Marine 6 (4,2) - HP: 25:
+        Pirate 2 (4,2) - HP: 0 - Or: 0
+
+Pirate 4 (1,6) - HP: 0 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:15 position:(5,9)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:20 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:7 position:(7,5)]
+Bombe[id:8 quantite:10 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:14 position:(3,1)]
+Bombe[id:17 quantite:19 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:19 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Marine 6 se déplace!
+---- AGENTS ----
+Pirate 1 (4,2) - HP: 0 - Or: 0
+Marine 1 (4,2) - HP: 8:
+        Pirate 1 (4,2) - HP: 0 - Or: 0
+
+Pirate 2 (4,3) - HP: 0 - Or: 0
+Pirate 3 (8,7) - HP: 50 - Or: 7
+Marine 2 (6,4) - HP: 25:
+
+Marine 3 (4,7) - HP: 25:
+
+Marine 4 (6,6) - HP: 25:
+
+Marine 5 (1,7) - HP: 25:
+        Pirate 4 (1,7) - HP: 0 - Or: 0
+
+Marine 6 (4,3) - HP: 25:
+        Pirate 2 (4,3) - HP: 0 - Or: 0
+
+Pirate 4 (1,7) - HP: 0 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:14 position:(5,9)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:19 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:6 position:(7,5)]
+Bombe[id:8 quantite:9 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:13 position:(3,1)]
+Bombe[id:17 quantite:18 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:18 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== NOUVELLE SIMULATION =====
+Marine 1 se déplace!
+Pirate 3 se déplace!
+Marine 2 se déplace!
+Marine 3 se déplace!
+Marine 4 se déplace!
+Marine 5 se déplace!
+Marine 6 se déplace!
+---- AGENTS ----
+Pirate 1 (4,3) - HP: 0 - Or: 0
+Marine 1 (4,3) - HP: 8:
+        Pirate 1 (4,3) - HP: 0 - Or: 0
+
+Pirate 2 (3,3) - HP: 0 - Or: 0
+Pirate 3 (8,6) - HP: 50 - Or: 7
+Marine 2 (5,4) - HP: 25:
+
+Marine 3 (4,8) - HP: 25:
+
+Marine 4 (6,5) - HP: 25:
+
+Marine 5 (1,6) - HP: 25:
+        Pirate 4 (1,6) - HP: 0 - Or: 0
+
+Marine 6 (3,3) - HP: 25:
+        Pirate 2 (3,3) - HP: 0 - Or: 0
+
+Pirate 4 (1,6) - HP: 0 - Or: 0
+---- RESSOURCES ----
+Tresor[id:1 quantite:14 position:(7,2)]
+Bombe[id:2 quantite:13 position:(5,9)]
+Tresor[id:4 quantite:7 position:(9,10)]
+Bombe[id:5 quantite:18 position:(3,9)]
+Tresor[id:6 quantite:11 position:(9,7)]
+Bombe[id:7 quantite:5 position:(7,5)]
+Bombe[id:8 quantite:8 position:(6,8)]
+Tresor[id:9 quantite:11 position:(3,3)]
+Tresor[id:12 quantite:13 position:(8,4)]
+Tresor[id:13 quantite:9 position:(6,2)]
+Bombe[id:15 quantite:12 position:(3,1)]
+Bombe[id:17 quantite:17 position:(10,9)]
+Tresor[id:18 quantite:9 position:(6,4)]
+Tresor[id:20 quantite:13 position:(5,1)]
+Tresor[id:23 quantite:14 position:(1,3)]
+Tresor[id:24 quantite:9 position:(10,1)]
+Tresor[id:25 quantite:14 position:(2,10)]
+Bombe[id:26 quantite:17 position:(10,10)]
+Tresor[id:29 quantite:10 position:(3,8)]
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |Tresor|      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Bombe |      |Tresor|      |      |      |      |Tresor|Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |Tresor|      |      |      |Bombe |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |Tresor|      |      |Bombe |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |Tresor|      |      |      |      |      |      |
+:------:------:------:------:------:------:------:------:------:------:
+|      |      |      |      |      |      |Tresor|      |      |Tresor|
+:------:------:------:------:------:------:------:------:------:------:
+|Tresor|      |      |      |      |      |      |      |Bombe |Bombe |
+:------:------:------:------:------:------:------:------:------:------:
+===== FIN SIMULATION =====
+Liste des ressources présentes actuellement sur le terrain :
+- Tresor[id:23 quantite:14 position:(1,3)]
+- Tresor[id:25 quantite:14 position:(2,10)]
+- Bombe[id:15 quantite:12 position:(3,1)]
+- Tresor[id:9 quantite:11 position:(3,3)]
+- Tresor[id:29 quantite:10 position:(3,8)]
+- Bombe[id:5 quantite:18 position:(3,9)]
+- Tresor[id:20 quantite:13 position:(5,1)]
+- Bombe[id:2 quantite:13 position:(5,9)]
+- Tresor[id:13 quantite:9 position:(6,2)]
+- Tresor[id:18 quantite:9 position:(6,4)]
+- Bombe[id:8 quantite:8 position:(6,8)]
+- Tresor[id:1 quantite:14 position:(7,2)]
+- Bombe[id:7 quantite:5 position:(7,5)]
+- Tresor[id:12 quantite:13 position:(8,4)]
+- Tresor[id:6 quantite:11 position:(9,7)]
+- Tresor[id:4 quantite:7 position:(9,10)]
+- Tresor[id:24 quantite:9 position:(10,1)]
+- Bombe[id:17 quantite:17 position:(10,9)]
+- Bombe[id:26 quantite:17 position:(10,10)]
+Les infos à voir:
+- Nombre de marines: 6
+- Nombre de pirates: 4
+- Or: 15
+- Pirates arrêtées: 3
+- Bombes activées: 5
+- Nombre de fois (en panne): 2
