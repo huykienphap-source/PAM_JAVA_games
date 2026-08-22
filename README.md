@@ -13,3 +13,5 @@ L'objectif est de développer un jeu de stratégie/gestion de ressources en Java
 - Gestion des ressources et des agents
 - Déplacement et interaction des entités
 - Affichage en mode texte
+
+© KIEN Le Dang Huy
